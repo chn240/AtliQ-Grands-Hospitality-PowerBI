@@ -13,7 +13,7 @@ This interactive **Power BI dashboard** transforms raw booking and capacity reco
 
 ## Dashboard Preview
 > *(Replace the paths below with your exported dashboard screenshots)*
-![Dashboard Overview](assets/dashboard_overview.png)
+![Dashboard Overview](dashboard_overview.png)
 
 ---
 
