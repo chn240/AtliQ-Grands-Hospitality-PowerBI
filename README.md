@@ -1,4 +1,4 @@
-# AtliQ Grands — Hospitality Revenue & Performance Analysis
+# AtliQ Grands - Hospitality Revenue & Performance Analysis
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Data%20Modeling-0078D4?style=for-the-badge)
@@ -20,12 +20,12 @@ This interactive **Power BI dashboard** transforms raw booking and capacity reco
 ## Data Model & Architecture
 The report is built on a **Star Schema** data model:
 * **Fact Tables:**
-  * `fact_bookings` — Granular booking-level records (revenue generated, revenue realized, ratings, booking status, platform).
-  * `fact_aggregated_bookings` — Daily property-level capacity and successful bookings.
+  * `fact_bookings` - Granular booking-level records (revenue generated, revenue realized, ratings, booking status, platform).
+  * `fact_aggregated_bookings` - Daily property-level capacity and successful bookings.
 * **Dimension Tables:**
-  * `dim_hotels` — Property ID, property name, category (Luxury / Business), and city.
-  * `dim_rooms` — Room ID and room class (Standard, Elite, Premium, Presidential).
-  * `dim_date` — Calendar dates, week numbers, months, and weekday/weekend flags.
+  * `dim_hotels` - Property ID, property name, category (Luxury / Business), and city.
+  * `dim_rooms` - Room ID and room class (Standard, Elite, Premium, Presidential).
+  * `dim_date` - Calendar dates, week numbers, months, and weekday/weekend flags.
 
 ---
 
@@ -35,9 +35,9 @@ The report is built on a **Star Schema** data model:
 * **ADR (Average Daily Rate):** Average rental revenue earned per occupied room (`Total Revenue / Rooms Sold`).
 * **RevPAR (Revenue Per Available Room):** Overall room revenue efficiency (`Total Revenue / Total Available Rooms`).
 * **Operational Capacity KPIs:**
-  * **DSRN** — Daily Sellable Room Nights
-  * **DBRN** — Daily Booked Room Nights
-  * **DURN** — Daily Utilized Room Nights
+  * **DSRN** - Daily Sellable Room Nights
+  * **DBRN** - Daily Booked Room Nights
+  * **DURN** - Daily Utilized Room Nights
 * **WoW % Change:** Week-over-Week performance tracking across key metrics.
 
 ---
